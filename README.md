@@ -1,4 +1,4 @@
-# Blog-de-astronomia-
+# Blog de astronomia
 Uma breve demonstração dos meus conhecimentos de HTML e CSS com um blog fictício de astronomia
 
 <img width="959" height="528" alt="Captura de tela 2026-12-31 164938" src="https://github.com/user-attachments/assets/0d2c6f81-ef61-49c7-8b18-8f0fb7fe3f2b" />
